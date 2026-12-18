@@ -23,4 +23,7 @@ func main() {
 
 	<-doneChannel
 
+	close(emailChannel)
+	close(doneChannel)
+
 }
